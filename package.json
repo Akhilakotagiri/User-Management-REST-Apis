@@ -1,0 +1,17 @@
+{
+  "name": "user-management-rest-api",
+  "version": "1.0.0",
+  "description": "Express REST API with SQLite for user management",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.2.0",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
